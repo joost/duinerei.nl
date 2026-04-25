@@ -1,0 +1,17 @@
+# Cache from scripts/fetch_tomm.sh — re-fetch locally, do not ship
+/data/
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
