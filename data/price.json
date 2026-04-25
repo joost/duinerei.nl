@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "data": {
+    "costsOfStay": 705,
+    "total": 816.48,
+    "tax": 139.28,
+    "original": 816.48,
+    "deposit": 0,
+    "arrangements": {
+      "total": 0,
+      "calculations": []
+    },
+    "items": {
+      "total": 111.48,
+      "calculations": [
+        {
+          "id": 209610,
+          "name": "Schoonmaakkosten",
+          "group": "Schoonmaak",
+          "deposit": false,
+          "included": false,
+          "mandatory": true,
+          "amount": 1,
+          "price": 62.5
+        },
+        {
+          "id": 209256,
+          "name": "Boekingskosten",
+          "group": "Opties woningen",
+          "deposit": false,
+          "included": false,
+          "mandatory": true,
+          "amount": 1,
+          "price": 35
+        },
+        {
+          "id": 211743,
+          "name": "Toeristenbelasting",
+          "group": "Artikelen",
+          "deposit": false,
+          "included": false,
+          "mandatory": true,
+          "amount": 1,
+          "price": 13.98
+        }
+      ]
+    },
+    "discounts": {
+      "total": 0,
+      "calculations": []
+    },
+    "currency": "euro",
+    "voucherCodeValid": true
+  }
+}
